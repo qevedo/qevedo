@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "qevedo"
-version = "0.1.1"
+version = "0.1.2"
 description = "The Qevedo quantum toolkit: the QCC compiler (qevedo.compiler) and the Qevedo simulator (qevedo.simulator)"
 readme = "README.md"
 license = "MIT"
